@@ -99,7 +99,7 @@ DESTRUCTOR
 
 ## Authors
 
-Dave Parkinson, davep@dhparki.com
+Dave Parkinson, dhparki@outlook.com
 
 ## Version History
 

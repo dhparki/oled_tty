@@ -1,5 +1,5 @@
 """ oled_tty extends SSD1306_I2C with type function with word-wrap, DaveP V0.1 Dec 25
-    Dave Parkinson, davep@dhparki.com
+    Dave Parkinson, dhparki@outlook.com
     Requires https://github.com/micropython/micropython-lib/blob/master/micropython/drivers/display/ssd1306/ssd1306.py
     V0,2 Added smooth-scroll Feb 26
     V0.3 Added big text, reverse and marquee Feb 26
